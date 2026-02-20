@@ -1,0 +1,20 @@
+# Ignore dataset files (Too large for GitHub)
+*.xlsx
+*.csv
+*.xls
+
+# Ignore Python cache and temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore sensitive keys (if you ever save ngrok token in a file)
+.env
+token.txt
+
+# Ignore Mac OS system files
+.DS_Store
