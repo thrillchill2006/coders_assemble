@@ -18,4 +18,10 @@ An AI-driven dashboard built for Indian Railways to automatically categorize pas
    `pip install -r requirements.txt`
 3. Launch the FastAPI backend:
    `python main.py`
-4. Open `railway_dashboard.html` in your browser.
+4. Open `railway_dashboard_updated.html` in your browser.
+
+
+##📸 Live Dashboard Preview:
+<img width="1776" height="824" alt="Screenshot 2026-02-20 172550" src="https://github.com/user-attachments/assets/0acf5e8f-5ef3-4841-a1f9-f14e7e2afa84" />
+<img width="1758" height="838" alt="Screenshot 2026-02-20 172215" src="https://github.com/user-attachments/assets/24544c36-c737-4267-bdc5-5df9895ad7cf" />
+
