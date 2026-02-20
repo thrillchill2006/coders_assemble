@@ -2,6 +2,7 @@
 *.xlsx
 *.csv
 *.xls
+*.pptx
 
 # Ignore Python cache and temporary files
 __pycache__/
